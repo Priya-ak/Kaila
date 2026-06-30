@@ -44,3 +44,35 @@ src-tauri/target/
 
 # Python cache
 .cache/
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Python
+.cache/
+
+# Build
+dist/
+build/
+
+# Node
+node_modules/
+
+# Tauri
+src-tauri/target/
+
+# OS
+Thumbs.db
+.DS_Store

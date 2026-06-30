@@ -10,6 +10,10 @@ DEFAULT_LOG_LEVEL: str = "DEBUG"
 DEFAULT_DATABASE_URL: str = "sqlite+aiosqlite:///./data/kaila.db"
 DEFAULT_VECTOR_DB_PATH: str = "./data/chroma"
 DEFAULT_OLLAMA_HOST: str = "http://localhost:11434"
+DEFAULT_OLLAMA_MODEL: str = "llama3.2"
+DEFAULT_LLM_PROVIDER: str = "ollama"
+DEFAULT_LLM_TIMEOUT: int = 60
+DEFAULT_LLM_RETRIES: int = 3
 DEFAULT_HOST: str = "0.0.0.0"
 DEFAULT_PORT: int = 8000
 

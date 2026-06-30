@@ -1,4 +1,4 @@
-from app.core.config import get_settings, Settings
+from app.core.config import Settings, get_settings
 
 __all__ = [
     "Settings",

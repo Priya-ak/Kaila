@@ -10,8 +10,12 @@ from app.core.config.constants import (
     APP_VERSION,
     DEFAULT_DATABASE_URL,
     DEFAULT_HOST,
+    DEFAULT_LLM_PROVIDER,
+    DEFAULT_LLM_RETRIES,
+    DEFAULT_LLM_TIMEOUT,
     DEFAULT_LOG_LEVEL,
     DEFAULT_OLLAMA_HOST,
+    DEFAULT_OLLAMA_MODEL,
     DEFAULT_PORT,
     DEFAULT_SECRET_KEY,
     DEFAULT_VECTOR_DB_PATH,
@@ -42,6 +46,10 @@ class Settings(BaseSettings):
 
     database_url: str = DEFAULT_DATABASE_URL
     ollama_host: str = DEFAULT_OLLAMA_HOST
+    ollama_model: str = DEFAULT_OLLAMA_MODEL
+    llm_provider: str = DEFAULT_LLM_PROVIDER
+    llm_timeout: int = DEFAULT_LLM_TIMEOUT
+    llm_retries: int = DEFAULT_LLM_RETRIES
     vector_db_path: str = DEFAULT_VECTOR_DB_PATH
     secret_key: str = DEFAULT_SECRET_KEY
 
